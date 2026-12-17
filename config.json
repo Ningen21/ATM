@@ -1,0 +1,6 @@
+{
+  "DESIGN_NAME": "atm_core",
+  "VERILOG_FILES": ["dir::atm_core.sv"],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20.0
+}
