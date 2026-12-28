@@ -1,0 +1,29 @@
+Pemeriksaan ulang waveform Icarus Verilog dari arsip atm-asic.7z
+Data dari tb/atm_core.vcd dan tb/vectors.hex. Ini hasil pembacaan VCD, bukan salinan konsol simulator.
+Keputusan PASS mengikuti atm_core_tb.sv untuk state dan saldo. Motor dan lock dicatat terpisah.
+
+PASS vec[00] t=16 ns state=0 bal=1000 expected=(0,1000) motor=0 lock=0 pass_cnt=1 fail_cnt=0
+PASS vec[01] t=26 ns state=1 bal=1000 expected=(1,1000) motor=0 lock=0 pass_cnt=2 fail_cnt=0
+PASS vec[02] t=36 ns state=1 bal=1000 expected=(1,1000) motor=0 lock=0 pass_cnt=3 fail_cnt=0
+PASS vec[03] t=46 ns state=1 bal=1000 expected=(1,1000) motor=0 lock=0 pass_cnt=4 fail_cnt=0
+PASS vec[04] t=56 ns state=6 bal=1000 expected=(6,1000) motor=0 lock=1 pass_cnt=5 fail_cnt=0
+PASS vec[05] t=66 ns state=0 bal=1000 expected=(0,1000) motor=0 lock=0 pass_cnt=6 fail_cnt=0
+PASS vec[06] t=76 ns state=1 bal=1000 expected=(1,1000) motor=0 lock=0 pass_cnt=7 fail_cnt=0
+PASS vec[07] t=86 ns state=2 bal=1000 expected=(2,1000) motor=0 lock=0 pass_cnt=8 fail_cnt=0
+PASS vec[08] t=96 ns state=3 bal=1000 expected=(3,1000) motor=0 lock=0 pass_cnt=9 fail_cnt=0
+PASS vec[09] t=106 ns state=7 bal=800 expected=(7,800) motor=1 lock=0 pass_cnt=10 fail_cnt=0
+PASS vec[10] t=116 ns state=0 bal=800 expected=(0,800) motor=0 lock=0 pass_cnt=11 fail_cnt=0
+PASS vec[11] t=126 ns state=1 bal=800 expected=(1,800) motor=0 lock=0 pass_cnt=12 fail_cnt=0
+PASS vec[12] t=136 ns state=2 bal=800 expected=(2,800) motor=0 lock=0 pass_cnt=13 fail_cnt=0
+PASS vec[13] t=146 ns state=3 bal=800 expected=(3,800) motor=0 lock=0 pass_cnt=14 fail_cnt=0
+PASS vec[14] t=156 ns state=6 bal=800 expected=(6,800) motor=0 lock=0 pass_cnt=15 fail_cnt=0
+PASS vec[15] t=166 ns state=2 bal=800 expected=(2,800) motor=0 lock=0 pass_cnt=16 fail_cnt=0
+PASS vec[16] t=176 ns state=4 bal=800 expected=(4,800) motor=0 lock=0 pass_cnt=17 fail_cnt=0
+PASS vec[17] t=186 ns state=8 bal=1100 expected=(8,1100) motor=0 lock=0 pass_cnt=18 fail_cnt=0
+PASS vec[18] t=196 ns state=2 bal=1100 expected=(2,1100) motor=0 lock=0 pass_cnt=19 fail_cnt=0
+PASS vec[19] t=206 ns state=5 bal=1100 expected=(5,1100) motor=0 lock=0 pass_cnt=20 fail_cnt=0
+PASS vec[20] t=216 ns state=2 bal=1100 expected=(2,1100) motor=0 lock=0 pass_cnt=21 fail_cnt=0
+PASS vec[21] t=226 ns state=0 bal=1100 expected=(0,1100) motor=0 lock=0 pass_cnt=22 fail_cnt=0
+
+SUMMARY: PASS=22 FAIL=0
+SHA256 atm_core.vcd 2751b724cfd2ef008a59a422b166cc6a31e10770f22508d985e652da2b87deb2
