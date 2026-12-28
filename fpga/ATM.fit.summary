@@ -1,0 +1,16 @@
+Fitter Status : Successful - Sat Dec 26 17:20:07 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : ATM
+Top-level Entity Name : fpga_wrapper
+Family : Cyclone IV E
+Device : EP4CE22F17C6
+Timing Models : Final
+Total logic elements : 114 / 22,320 ( < 1 % )
+    Total combinational functions : 108 / 22,320 ( < 1 % )
+    Dedicated logic registers : 27 / 22,320 ( < 1 % )
+Total registers : 27
+Total pins : 56 / 154 ( 36 % )
+Total virtual pins : 0
+Total memory bits : 0 / 608,256 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 132 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
